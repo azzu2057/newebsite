@@ -1,1 +1,3 @@
-# author azzu <br> new app idea
+# author azzu  r
+<br> 
+new app idea
